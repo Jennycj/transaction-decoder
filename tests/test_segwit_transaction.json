@@ -1,0 +1,37 @@
+{
+  "transaction_id": "434980dd744c13ea01818140225aaa6c87fbeca7cee32d30bc1eb4221e80e5bf",
+  "version": 1,
+  "inputs": [
+    {
+      "txid": "d86707a45b29339b9d9c5322299cc02e35286668063bdd0602ff2b142d5f6d90",
+      "vout": 2,
+      "script_sig": "2200202035e78a6b34d583ad0a874b80ee41a0507b92cf0b671656108f594c7f75ca90",
+      "txinwitness": [
+        "",
+        "3045022100c3fb27ea902f57622fab7a46afee731259f20e29d58395b2b9d14c62056382bd0220762a95cfb5a1477a2eb8fe101ca94939871a3f08d65a0ab90b45bd887d324fdd01",
+        "3045022100c19e04ea83299db9f3507d8fa3a383f9620316dd4e717357f64c13fbde3ce7e6022052facb0884ba40aa07e088f05abe3cca2c774f784e6fb3f766a5c3f9c4b3c8b801",
+        "5221029103d1dfbbee9ea5249ee0b03ca59e08291ce34a7467513edf8ea767b5aa26382103dce07bea5905a1c3e70f86c1f74f0e98e7cf3b6f5d02226a4c531c9e930c613b210268d8878afaf4b55118519d8520fe0db27f9596a812d4378f4bf4a96a5333694653ae"
+      ],
+      "sequence": 4294967295
+    }
+  ],
+  "outputs": [
+    {
+      "amount": 0.004213,
+      "script_pubkey": "a914f5876a388a15878492055f62d09c5222ad2688ad87"
+    },
+    {
+      "amount": 1.405,
+      "script_pubkey": "76a914642174655f972c839c4606816cead2ad13ff910588ac"
+    },
+    {
+      "amount": 1.46192623,
+      "script_pubkey": "a914b8a9a8ba8cf965b7df6b05afd948e53c351b2c0d87"
+    },
+    {
+      "amount": 1.46192624,
+      "script_pubkey": "a9141988a27e3c2df4ddee7fad5a2303d086179b2a3087"
+    }
+  ],
+  "lock_time": 0
+}

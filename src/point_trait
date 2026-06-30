@@ -1,0 +1,31 @@
+use std::ops::{Add, Mul};
+
+struct Point<T: Add + Mul> {
+    x: T,
+    y: T
+}
+
+impl<T> Point<T>
+where   T: Add<Output = T> + Mul<Output = T> + Copy,
+        f64: From<T>
+{
+    fn distance_from_zero(&self) -> f64
+    {
+        let float_sum: f64 = ((self.x * self.x + self.y * self.y)).into();
+        float_sum.sqrt()
+    }
+}
+
+fn main() {
+    let p1 = Point { x: 3_u8, y: 4_u8 };
+    println!("distance: {}", p1.distance_from_zero());
+    
+    let p2 = Point { x: 3_f32, y: 4_f32 };
+    println!("distance: {}", p2.distance_from_zero());
+    
+    let p3 = Point { x: -3, y: -4 };
+    println!("distance: {}", p3.distance_from_zero());
+    
+    // this should not be allowed
+    // let p4 = Point { x: "a", y: "b" }; 
+}
